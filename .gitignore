@@ -1,0 +1,40 @@
+# Local secrets. Keep only the empty public template.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+
+# Local databases contain imported conversations, model output, and baselines.
+backend/data/*
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# User-provided or generated local artifacts.
+uploads/
+private/
+local-data/
+outputs/
+work/
+
+# Machine-specific Codex material.
+docs/CODEX_NEW_THREAD_HANDOFF.md
+docs/PPT_CORE_MATERIAL.md
+.agents/
+.codex/
+
+# Python, test, editor, and operating-system caches.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+.DS_Store
+*.swp
+*.swo
+*~
